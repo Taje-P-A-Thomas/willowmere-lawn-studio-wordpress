@@ -84,9 +84,8 @@ add_action( 'wp_head', function () {
 .pw-card:hover,.wm-card:hover,.wp-block-column.has-background:hover{
   transform:translateY(-4px);box-shadow:0 16px 34px rgba(24,74,45,.12);border-color:#cfe0d4!important;
 }
-/* Contrast: lift muted body text a touch for readability */
-.pw-section p,.pw-card p,.wm-card p{color:#374151;}
-.pw-muted,.has-text-color.has-cyan-bluish-gray-color{color:#4b5563!important;}
+/* (No blanket paragraph recolour: the theme already reads well on light sections,
+   and a global darken made the dark hero's subtitle hard to read.) */
 /* Headline: tighten the serif display slightly */
 h1,h2,.pw-h1,.pw-h2{letter-spacing:-.01em;}
 /* Eyebrow pills stay legible */
