@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Willowmere Gardens portfolio polish
  * Description: A search description, a concept-site label and clean, licensed gallery photos in place of the repeated watermarked one. Built by Taje Thomas.
- * Version: 1.0.2
+ * Version: 1.1.0
  * Author: Taje Thomas
  */
 if (!defined('ABSPATH')) { exit; }
@@ -102,7 +102,13 @@ function taje_wm_fix_html($html) {
     'Weed &amp; feed &middot; 6 weeks later' => 'Soft, well-kept grass',
     'Weed & feed · 6 weeks later' => 'Soft, well-kept grass',
     'Every visit ends with photos so you can see exactly what was done, even when you are not home.' => 'Drag the slider to see the lawn empty and fully set up for an event.',
+    // The badge said 4.9 while the reviews average 4.7 (5, 5 and 4 stars).
+    'Rated 4.9 by local guests' => 'Rated 4.7 by local guests',
+    // The third gallery photo is a close view of the grass, not a set-up.
+    'Set up for a celebration' => 'Soft, level grass underfoot',
   );
+  // The logo link had no readable name for screen readers.
+  $html = preg_replace('/<a class="brand"(?![^>]*aria-label)/', '<a class="brand" aria-label="Willowmere Gardens home"', $html);
   return strtr($html, $copy);
 }
 add_action('template_redirect', function () {
@@ -115,3 +121,16 @@ add_action('wp_footer', function () {
   if (!is_front_page()) { return; }
   echo '<script>(function(){var h=document.querySelector("main h1");if(!h)return;var p=h.nextElementSibling;if(!p||p.tagName!=="P")return;var c=getComputedStyle(h).color.match(/\\d+/g);if(!c)return;var l=(0.2126*c[0]+0.7152*c[1]+0.0722*c[2])/255;if(l<0.7)return;p.style.color="rgba(255,255,255,.92)";p.style.textShadow="0 1px 2px rgba(0,0,0,.35)";})();</script>';
 }, 98);
+
+/* ---- A+ pass: readable section labels and a steadier page while it loads ---- */
+add_action('wp_head', function () {
+  if (is_admin()) { return; }
+  echo '<style>'
+    // Pink section labels: darker text so they pass contrast on the pale pink pill.
+    . '.pw-eyebrow{color:#9b2c45!important}'
+    // Reserve space for the before/after scenes and gallery photos so nothing jumps as images arrive.
+    . '.wm-ba{aspect-ratio:4/3;min-height:220px}'
+    . 'main figure img{aspect-ratio:4/3;width:100%;height:auto;object-fit:cover}'
+    . '</style>' . "\n";
+}, 99);
+
