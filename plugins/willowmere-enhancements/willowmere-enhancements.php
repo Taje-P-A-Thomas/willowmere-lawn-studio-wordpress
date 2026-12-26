@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: Willowmere Gardens portfolio polish
+ * Plugin Name: Willowmere Gardens enhancements
  * Description: A search description, a concept-site label and clean, licensed gallery photos in place of the repeated watermarked one. Built by Taje Thomas.
- * Version: 1.1.0
+ * Version: 2.0.0
  * Author: Taje Thomas
  */
 if (!defined('ABSPATH')) { exit; }
@@ -54,7 +54,7 @@ if (!function_exists('taje_polish_meta')) {
 
 /* ---- Gallery: swap the repeated watermarked stock photo for two different licensed photos ---- */
 if (!defined('TAJE_WM_ASSETS')) {
-  define('TAJE_WM_ASSETS', plugin_dir_url(__FILE__) . 'taje-willowmere-assets/');
+  define('TAJE_WM_ASSETS', plugin_dir_url(__FILE__) . 'willowmere-assets/');
 }
 function taje_wm_fix_html($html) {
   if (stripos($html, '<html') === false) { return $html; }
