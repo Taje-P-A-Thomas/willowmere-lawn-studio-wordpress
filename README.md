@@ -1,5 +1,7 @@
 # Willowmere Lawn Studio
 
+![CI](https://github.com/Taje-P-A-Thomas/willowmere-lawn-studio-wordpress/actions/workflows/ci.yml/badge.svg)
+
 WordPress plugin and design code for the Willowmere Lawn Studio site.
 
 ## Contents
