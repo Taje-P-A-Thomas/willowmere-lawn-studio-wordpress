@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Willowmere Gardens portfolio polish
  * Description: A search description, a concept-site label and clean, licensed gallery photos in place of the repeated watermarked one. Built by Taje Thomas.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Taje Thomas
  */
 if (!defined('ABSPATH')) { exit; }
@@ -109,3 +109,9 @@ add_action('template_redirect', function () {
   if (is_admin() || wp_doing_ajax() || is_feed() || (defined('REST_REQUEST') && REST_REQUEST)) { return; }
   ob_start('taje_wm_fix_html');
 }, 0);
+
+/* ---- Home hero: keep the subtitle readable on phones (light text on the dark green hero) ---- */
+add_action('wp_footer', function () {
+  if (!is_front_page()) { return; }
+  echo '<script>(function(){var h=document.querySelector("main h1");if(!h)return;var p=h.nextElementSibling;if(!p||p.tagName!=="P")return;var c=getComputedStyle(h).color.match(/\\d+/g);if(!c)return;var l=(0.2126*c[0]+0.7152*c[1]+0.0722*c[2])/255;if(l<0.7)return;p.style.color="rgba(255,255,255,.92)";p.style.textShadow="0 1px 2px rgba(0,0,0,.35)";})();</script>';
+}, 98);
