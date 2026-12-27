@@ -4,6 +4,8 @@
  * Description: Hire the lawn as an event venue - packages, an instant hire quote, booking enquiries, a referral programme with a 15% split, a reviews wall and a before/after look.
  * Version: 2.0
  * Author: Taje Thomas
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;

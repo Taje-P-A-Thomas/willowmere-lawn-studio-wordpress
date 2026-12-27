@@ -3,6 +3,8 @@
  * Plugin Name: Willowmere Gardens — Refresh
  * Description: Light visual refresh (type scale, buttons, cards, contrast, mobile tap targets) layered over the existing design, and a repair for the broken before/after slider using self-contained SVG scenes. Keeps the green colour scheme and every feature. Loads late so it wins the cascade; touches no existing files.
  * Version: 1.0
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 
 if ( ! defined( 'ABSPATH' ) ) {

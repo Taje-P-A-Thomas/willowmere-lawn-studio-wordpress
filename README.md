@@ -63,3 +63,7 @@ GitHub Actions runs a PHP syntax check (PHP 7.4 and 8.3), PHPCS and the tests on
 ## Notes
 
 The real before/after photos were never uploaded to the host, so the refresh file supplies on-brand SVG stand-ins. Replace them with real photos later by uploading them and pointing the slider at them.
+
+## Licence
+
+GPL-2.0-or-later (GNU General Public License v2 or later). Copyright (c) 2026 Tajé Pierre André Thomas for his own code; see [LICENSE](LICENSE). Third-party files keep their own licences.
