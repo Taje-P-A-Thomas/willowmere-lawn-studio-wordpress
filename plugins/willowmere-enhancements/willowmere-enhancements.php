@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Willowmere Gardens enhancements
  * Description: A search description, a concept-site label and clean, licensed gallery photos in place of the repeated watermarked one. Built by Taje Thomas.
- * Version: 2.0.0
+ * Version: 2.1.0
  * Author: Taje Thomas
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -146,7 +146,11 @@ function taje_wm_fix_html( $html ) {
 		'Rated 4.9 by local guests'                 => 'Rated 4.7 by local guests',
 		// The third gallery photo is a close view of the grass, not a set-up.
 		'Set up for a celebration'                  => 'Soft, level grass underfoot',
+		// Name the PayPal test deposit that the booking enquiry offers once it is sent.
+		'A deposit secures your booking, and the balance is due before your event.' => 'A 25% deposit secures your booking. You can pay it with PayPal’s test sandbox (no real money) right after you send your enquiry, and the balance is due before your event.',
 	);
+	// Web fonts swapping in late moved the whole hero down; keep the first paint's fonts instead.
+	$html = preg_replace( '#(fonts\.googleapis\.com/css2?\?[^"\']*?)display=swap#', '$1display=optional', $html );
 	// The logo link had no readable name for screen readers.
 	$html = preg_replace( '/<a class="brand"(?![^>]*aria-label)/', '<a class="brand" aria-label="Willowmere Gardens home"', $html );
 	return strtr( $html, $copy );

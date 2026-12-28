@@ -71,7 +71,7 @@ add_action(
 	function () {
 		echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
 		echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
-		echo '<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">' . "\n"; // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedStylesheet -- printed right after the preconnect hints so the fonts start loading early.
+		echo '<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=optional" rel="stylesheet">' . "\n"; // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedStylesheet -- printed right after the preconnect hints so the fonts start loading early.
 		?>
 <style id="wm-refresh">
 :root{--wm-green:#184a2d;--wm-green2:#2f7d4f;--wm-ink:#1f2937;--wm-cream:#f5f2ea;}
