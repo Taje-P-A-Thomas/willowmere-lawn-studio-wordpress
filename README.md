@@ -19,6 +19,7 @@ Built by Taje Thomas.
 - Readable section labels, larger phone tap targets and a steadier page while images load
 - Search description, social preview tags and a "Concept site" note on every page
 - PayPal sandbox test checkout (no real money): an optional 25% hire deposit with PayPal (test) after a booking enquiry
+- A dashboard widget, "at a glance": booking enquiries, referrals and reviews, with what is waiting in amber, what is done in green and what is closed in grey
 
 ## Stack
 
@@ -40,6 +41,7 @@ plugins/willowmere-enhancements/
   willowmere-assets/             licensed gallery photos
 plugins/paypal-sandbox-checkout/ PayPal test checkout plugin (sandbox only, no real money)
 mu-plugins/
+  willowmere-at-a-glance.php     the dashboard widget
   zz-willowmere-refresh.php      refreshed look (loads on its own)
 tests/                           PHP tests (php tests/run.php)
 phpcs.xml.dist                   PHPCS rules
@@ -50,7 +52,7 @@ composer.json, composer.lock     PHPCS and the WordPress standard
 
 1. Copy `willowmere-lawn-studio/` into `wp-content/plugins/` and activate **Willowmere Lawn Studio** under Plugins.
 2. Zip `plugins/willowmere-enhancements/`, upload it under Plugins > Add Plugin > Upload and activate **Willowmere Gardens enhancements**.
-3. Copy `mu-plugins/zz-willowmere-refresh.php` into `wp-content/mu-plugins/`. WordPress loads it automatically; it hooks late so its styles win.
+3. Copy `mu-plugins/zz-willowmere-refresh.php` into `wp-content/mu-plugins/` (and `mu-plugins/willowmere-at-a-glance.php`, the dashboard widget). WordPress loads it automatically; it hooks late so its styles win.
 4. Optional: install `plugins/paypal-sandbox-checkout/` for PayPal test payments, as described under [PayPal test checkout (sandbox)](#paypal-test-checkout-sandbox).
 
 ## PayPal test checkout (sandbox)
