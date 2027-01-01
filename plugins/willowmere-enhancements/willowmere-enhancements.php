@@ -10,7 +10,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-define( 'TAJE_SITE_DESC', 'Willowmere Gardens: hire a private garden lawn for weddings, parties and family events, with easy booking enquiries and a referral programme. A concept site by Taje Thomas.' );
+define( 'TAJE_SITE_DESC', 'Willowmere Gardens: hire a private garden lawn for weddings, parties and family events, with easy booking enquiries and a referral programme. A concept site. Designed and Developed by Tajé Pierre André Thomas.' );
 define( 'TAJE_SITE_IMG', '' );
 
 /* ---- Shared portfolio polish: search description + concept label ---- */
@@ -51,7 +51,7 @@ if ( ! function_exists( 'taje_polish_meta' ) ) {
 		if ( is_admin() ) {
 			return;
 		}
-		echo '<div class="taje-concept-note" role="note"><span>Concept site</span> designed and built by Taje Thomas as a portfolio piece. Names, prices and orders are samples; nothing here is a real business or takes real payments.</div>';
+		echo '<div class="taje-concept-note" role="note"><span>Concept site</span> Designed and Developed by Tajé Pierre André Thomas as a portfolio piece. Names, prices and orders are samples; nothing here is a real business or takes real payments.</div>';
 		echo '<style>.taje-concept-note{background:#14141a;color:#ececf1;font:500 13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:12px 16px;margin:0}.taje-concept-note span{display:inline-block;background:#ececf1;color:#14141a;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:11px;padding:2px 8px;border-radius:999px;margin-right:6px}</style>';
 	// Dropdown parents that link to "#": point them at their first sub-page so tapping them goes somewhere.
 		echo '<script>document.querySelectorAll(\'li.menu-item-has-children > a[href="#"]\').forEach(function(a){var s=a.parentNode.querySelector(".sub-menu a[href]:not([href=\\"#\\"])");if(s){a.setAttribute("href",s.getAttribute("href"));}});</script>';
@@ -144,6 +144,9 @@ function taje_wm_fix_html( $html ) {
 		'Every visit ends with photos so you can see exactly what was done, even when you are not home.' => 'Drag the slider to see the lawn empty and fully set up for an event.',
 		// The badge said 4.9 while the reviews average 4.7 (5, 5 and 4 stars).
 		'Rated 4.9 by local guests'                 => 'Rated 4.7 by local guests',
+		// The footer credit, in the wording Taje chose.
+		'Built by <strong>Taje Thomas</strong>'     => 'Designed and Developed by <strong>Tajé Pierre André Thomas</strong>',
+		'Built by Taje Thomas'                      => 'Designed and Developed by Tajé Pierre André Thomas',
 		// The third gallery photo is a close view of the grass, not a set-up.
 		'Set up for a celebration'                  => 'Soft, level grass underfoot',
 		// Name the PayPal test deposit that the booking enquiry offers once it is sent.

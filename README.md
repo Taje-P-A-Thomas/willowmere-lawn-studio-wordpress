@@ -6,7 +6,7 @@ Custom WordPress code for **Willowmere Gardens**, a lawn venue for hire with an 
 
 **Live site:** https://willowmere.42web.io
 
-Built by Taje Thomas.
+Designed and Developed by Tajé Pierre André Thomas.
 
 ## Features
 
