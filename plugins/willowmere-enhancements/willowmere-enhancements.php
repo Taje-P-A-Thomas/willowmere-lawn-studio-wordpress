@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Willowmere Gardens enhancements
  * Description: A search description, a concept-site label and clean, licensed gallery photos in place of the repeated watermarked one. Built by Taje Thomas.
- * Version: 2.1.0
+ * Version: 2.1.1
  * Author: Taje Thomas
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -173,7 +173,7 @@ add_action(
 		if ( ! is_front_page() ) {
 			return;
 		}
-		echo '<script>(function(){var h=document.querySelector("main h1");if(!h)return;var p=h.nextElementSibling;if(!p||p.tagName!=="P")return;var c=getComputedStyle(h).color.match(/\\d+/g);if(!c)return;var l=(0.2126*c[0]+0.7152*c[1]+0.0722*c[2])/255;if(l<0.7)return;p.style.color="rgba(255,255,255,.92)";p.style.textShadow="0 1px 2px rgba(0,0,0,.35)";})();</script>';
+		echo '<script>(function(){var h=document.querySelector("main h1");if(!h)return;var p=h.nextElementSibling;if(!p||p.tagName!=="P")return;var c=getComputedStyle(h).color.match(/\\d+/g);if(!c)return;var l=(0.2126*c[0]+0.7152*c[1]+0.0722*c[2])/255;if(l<0.7)return;p.style.color="rgba(255,255,255,.92)";p.style.textShadow="0 1px 2px rgba(0,0,0,.35)";var e=h.previousElementSibling;if(e&&e.tagName==="P"){e.style.setProperty("color","#ffd6de","important");e.style.setProperty("background","rgba(255,255,255,.12)","important");}})();</script>';
 	},
 	98
 );
